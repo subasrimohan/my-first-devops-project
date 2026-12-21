@@ -1,0 +1,5 @@
+services:
+  website:
+    image: my-website
+    ports:
+      - "8080:80"
