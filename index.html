@@ -5,39 +5,65 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Subasri Mohan | UI/UX + DevOps</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;background:#fff;color:#1e293b;line-height:1.75}
+*{box-sizing:border-box}
+body{margin:0;background:#ffffff;color:#1a1a1a;font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.7;font-size:15px}
 a{color:#2563eb;text-decoration:none}
-.top{border-bottom:1px solid #e2e8f0;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:#fff;z-index:10}
-.top b{font-size:19px;letter-spacing:-.5px}.top b span{color:#2563eb}.top a{font-size:13px;margin-left:14px;color:#475569}
-.layout{display:flex;max-width:1150px;margin:auto}
-.sidebar{width:260px;min-width:260px;border-right:1px solid #e2e8f0;padding:24px 20px;position:sticky;top:57px;height:calc(100vh - 57px);overflow:auto}
-.sidebar b{font-size:12px;letter-spacing:1px;color:#64748b}.sidebar a{display:block;padding:7px 10px;border-radius:6px;font-size:14px;color:#334155;margin-top:4px}.sidebar a:hover,.sidebar a.active{background:#eff6ff;color:#2563eb;font-weight:700}
-.main{flex:1;padding:30px 36px;max-width:800px}
-.hero h1{font-size:42px;line-height:1.1;letter-spacing:-1.5px;color:#0f172a;margin:5px 0}.hero h1 span{color:#2563eb}
-.hero p{color:#475569;font-size:15px}
-.btn{display:inline-block;background:#0f172a;color:#fff!important;padding:11px 18px;border-radius:8px;font-size:13px;font-weight:700;margin:8px 8px 0 0}.btn2{background:#eff6ff;color:#2563eb!important}
-h2{font-size:28px;color:#0f172a;margin:48px 0 12px;padding-bottom:8px;border-bottom:2px solid #0f172a}
-h3{font-size:19px;margin:22px 0 8px;color:#0f172a}
-p{font-size:14.5px;color:#334155}
-.callout{border-left:4px solid #f59e0b;background:#fffbeb;padding:14px 16px;border-radius:0 8px 8px 0;margin:14px 0;font-size:14px}
-.callout.blue{border-color:#2563eb;background:#eff6ff}.callout.green{border-color:#16a34a;background:#f0fdf4}
-code{background:#f1f5f9;padding:2px 7px;border-radius:5px;font-size:13px;color:#dc2626}
-pre{background:#0f172a;color:#e2e8f0;padding:16px;border-radius:10px;overflow:auto;font-size:13px;line-height:1.6}
-table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}th,td{border:1px solid #e2e8f0;padding:10px;text-align:left}th{background:#f8fafc}
-.tag{display:inline-block;background:#eff6ff;padding:4px 10px;border-radius:20px;font-size:11px;font-weight:700;margin:4px 4px 0 0;color:#2563eb}
-.card{border:1px solid #e2e8f0;border-radius:12px;padding:20px;margin:14px 0}
-.check{list-style:none;padding:0}.check li{padding:6px 0;font-size:14px}.check li:before{content:"☐ ";font-size:16px}
-footer{border-top:1px solid #e2e8f0;padding:20px;text-align:center;color:#94a3b8;font-size:12px;margin-top:40px}
-@media(max-width:800px){.sidebar{display:none}.main{padding:22px 18px}.hero h1{font-size:32px}}
+a:hover{text-decoration:underline}
+/* TOP BAR - athe site maari */
+.top{border-bottom:1px solid #e5e7eb;padding:16px 22px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:#ffffff;z-index:20}
+.top .logo{font-weight:800;font-size:19px;letter-spacing:-.5px;color:#111}
+.top .logo span{color:#2563eb}
+.top nav a{font-size:14px;margin-left:18px;color:#4b5563;font-weight:500}
+/* LAYOUT - athe site maari */
+.layout{display:flex;max-width:1200px;margin:0 auto}
+.sidebar{width:270px;min-width:270px;padding:28px 20px;border-right:1px solid #e5e7eb;position:sticky;top:65px;height:calc(100vh - 65px);overflow-y:auto;background:#ffffff}
+.sidebar .toc-title{font-size:12px;font-weight:700;letter-spacing:1.2px;color:#6b7280;text-transform:uppercase}
+.sidebar a{display:block;padding:8px 12px;border-radius:6px;font-size:14px;color:#374151;margin-top:5px;font-weight:500}
+.sidebar a.active{background:#eff6ff;color:#2563eb;font-weight:700;border-left:3px solid #2563eb}
+.main{flex:1;padding:32px 42px;max-width:820px}
+.hero{padding:10px 0 10px}
+.hero .kicker{color:#2563eb;font-weight:700;font-size:12px;letter-spacing:1.5px;text-transform:uppercase}
+.hero h1{font-size:44px;line-height:1.08;letter-spacing:-1.8px;margin:10px 0 14px;font-weight:800;color:#111}
+.hero h1 span{color:#2563eb}
+.hero p{color:#4b5563;font-size:16px;max-width:660px}
+.btn{display:inline-block;background:#111827;color:#fff!important;padding:12px 20px;border-radius:6px;font-size:13px;font-weight:700;text-decoration:none!important;margin:10px 10px 0 0}
+.btn2{background:#eff6ff;color:#1d4ed8!important}
+/* HEADINGS - athe site maari */
+h2{font-size:30px;font-weight:800;letter-spacing:-.8px;color:#111;margin:52px 0 14px;padding-bottom:10px;border-bottom:2px solid #111}
+h3{font-size:20px;font-weight:700;color:#111;margin:28px 0 10px}
+p{color:#374151;font-size:15px}
+ul,ol{color:#374151;font-size:15px}
+/* CALLOUT - athe site maari yellow/blue box */
+.note{border:1px solid #fde68a;border-left:4px solid #f59e0b;background:#fffbeb;padding:14px 16px;border-radius:6px;margin:16px 0;font-size:14px}
+.note.blue{border-color:#bfdbfe;border-left-color:#2563eb;background:#eff6ff}
+.note.green{border-color:#bbf7d0;border-left-color:#16a34a;background:#f0fdf4}
+/* CODE - athe site maari black box */
+code{background:#f3f4f6;padding:2px 7px;border-radius:4px;font-size:13.5px;color:#dc2626;font-family:Consolas,monospace}
+pre{background:#111827;color:#e5e7eb;padding:18px;border-radius:8px;overflow:auto;font-size:13.5px;line-height:1.65;font-family:Consolas,monospace}
+pre code{background:none;color:#e5e7eb;padding:0}
+/* TABLE - athe site maari */
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px}
+th{background:#f9fafb;text-align:left;padding:11px 12px;border:1px solid #e5e7eb;font-weight:700}
+td{padding:11px 12px;border:1px solid #e5e7eb}
+/* CARD */
+.card{border:1px solid #e5e7eb;border-radius:10px;padding:20px;margin:14px 0;background:#fff}
+.card h3{margin:0 0 8px}
+.tag{display:inline-block;background:#eff6ff;color:#1d4ed8;padding:4px 10px;border-radius:20px;font-size:11px;font-weight:700;margin:5px 5px 0 0}
+footer{border-top:1px solid #e5e7eb;padding:22px;text-align:center;color:#9ca3af;font-size:12px;margin-top:50px}
+@media(max-width:820px){.sidebar{display:none}.main{padding:24px 18px}.hero h1{font-size:32px}.top nav{display:none}}
 </style>
 </head>
 <body>
-<div class="top"><b>SUBASRI<span>.MOHAN</span></b><div><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></div>
+
+<div class="top"><div class="logo">SUBASRI<span>.MOHAN</span></div><nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></div>
+
 <div class="layout">
-<aside class="sidebar"><b>📑 TABLE OF CONTENTS</b>
+<aside class="sidebar">
+<div class="toc-title">📑 Table of Contents - Complete Guide</div>
 <a href="#about" class="active">1. About Me</a>
-<a href="#skills">2. Skills - Core Pillars</a>
+<a href="#skills">2. Skills</a>
 <a href="#projects">3. Projects</a>
 <a href="#figma">4. Case Study - InfoFix</a>
 <a href="#experience">5. Experience</a>
@@ -47,51 +73,50 @@ footer{border-top:1px solid #e2e8f0;padding:20px;text-align:center;color:#94a3b8
 
 <main class="main">
 <div class="hero">
-<p style="color:#2563eb;font-weight:800;font-size:12px;letter-spacing:1px">B.TECH IT • 2026 GRADUATE • UI/UX + DEVOPS</p>
+<div class="kicker">B.Tech IT • 2026 Graduate • UI/UX + DevOps</div>
 <h1>Designing clean<br><span>& deploying smooth</span><br>experiences.</h1>
-<p>One comprehensive portfolio covering my journey - From <b>designing in Figma</b> to <b>deploying live</b> with Git, GitHub & Docker.</p>
+<p>One comprehensive portfolio covering my entire journey - From fundamentals to production-ready skills.</p>
 <a class="btn" href="#projects">VIEW PROJECTS →</a><a class="btn btn2" href="#contact">CONTACT ME</a>
 </div>
 
 <h2 id="about">1. About Me</h2>
 <p>I'm <b>Subasri Mohan</b>, a UI/UX Designer and aspiring DevOps Engineer from Chennai.</p>
-<div class="callout blue">💡 <b>DevOps Focus:</b> I don't just design - I deploy. Design → Code → Git → Live Website.</div>
-<p>I completed my B.Tech in Information Technology at <b>Jeppiaar Engineering College, Chennai</b>, graduating in 2026 with <b>80%</b>. During my internship at Crack Developers, I worked on wireframes, prototypes, user research and responsive layouts.</p>
-
+<div class="note blue">💡 <b>DevOps Focus:</b> I don't just design - I deploy. Design → Code → Git → Live Website.</div>
+<p>I completed my B.Tech in Information Technology at <b>Jeppiaar Engineering College, Chennai</b>, graduating in 2026 with <b>80%</b>. During my internship at <b>Crack Developers</b>, I worked on wireframes, interactive prototypes, user research, competitor analysis and responsive layouts.</p>
 <table><tr><th>Fact</th><th>Details</th></tr><tr><td><b>Academic Score</b></td><td>80%</td></tr><tr><td><b>Graduation</b></td><td>2026</td></tr><tr><td><b>Focus</b></td><td>UI/UX + DevOps</td></tr><tr><td><b>Projects</b></td><td>3 Featured Projects</td></tr></table>
 
-<h2 id="skills">2. Skills - Core Pillars</h2>
-<h3>2.1 What You Must Master</h3>
+<h2 id="skills">2. Skills</h2>
+<h3>2.1 Core Pillars (What You Must Master)</h3>
 <p>🎨 UI/UX, 🛠️ Figma, 💻 HTML/CSS, 🐧 Linux, 📦 Git, 🐳 Docker, ☁️ GitHub Pages</p>
-<div class="callout">🔥 <b>Critical:</b> Design + DevOps combo is 2-in-1 skill. Company-ku idhu dhan venum!</div>
-<div class="card"><h3>UI / UX</h3><p>Wireframing • Prototyping • User Research • Responsive Design</p><span class="tag">Figma</span><span class="tag">Illustrator</span><span class="tag">Photoshop</span><span class="tag">Canva</span></div>
-<div class="card"><h3>DevOps</h3><p>Linux • Git • GitHub • Docker • Deployment</p><pre>git add .
+<div class="note">🔥 <b>Critical:</b> Design + DevOps combo is 2-in-1 skill. Company-ku idhu dhan venum!</div>
+<div class="card"><h3>UI / UX</h3><p>Wireframing • Prototyping • User Research • Responsive Design • Typography</p><span class="tag">Figma</span><span class="tag">Illustrator</span><span class="tag">Photoshop</span><span class="tag">Canva</span></div>
+<div class="card"><h3>DevOps</h3><p>Linux • Git • GitHub • Docker • GitHub Pages • Deployment</p><pre><code>git add .
 git commit -m "portfolio update"
 git push origin main
-# Live in 2 mins on GitHub Pages 🚀</pre></div>
+# Live in 2 mins on GitHub Pages</code></pre></div>
 <div class="card"><h3>Frontend + Technical</h3><p>HTML5 • CSS3 • Python (Basic) • SQL</p></div>
 
 <h2 id="projects">3. Projects</h2>
-<div class="card"><h3>Project 01 - Expense Tracker</h3><p>Expense management app with analytical dashboard.</p><span class="tag">WEB APP</span><span class="tag">ANALYTICS</span></div>
-<div class="card"><h3>Project 02 - Billing Application</h3><p>Mobile billing app prototype - simple checkout journey in Figma.</p><span class="tag">FIGMA</span><span class="tag">MOBILE</span></div>
-<div class="card"><h3>Project 03 - My First DevOps Project ⭐</h3><p>Designed portfolio in HTML/CSS, managed with Git & GitHub, deployed live using GitHub Pages + Docker.</p><span class="tag">LINUX</span><span class="tag">GIT</span><span class="tag">DOCKER</span><br><br><a href="https://subasrimohan.github.io/my-first-devops-project/"><b>View Live Project →</b></a></div>
+<div class="card"><h3>Project 01 - Expense Tracker with Analytical Dashboard</h3><p>An expense management application for organizing spending data and presenting useful insights through an analytical dashboard.</p><span class="tag">WEB APP</span><span class="tag">ANALYTICS</span></div>
+<div class="card"><h3>Project 02 - Billing Application</h3><p>A mobile billing application prototype focused on simplifying the checkout journey, using Figma to build a consistent UI system.</p><span class="tag">FIGMA</span><span class="tag">MOBILE</span></div>
+<div class="card"><h3>Project 03 - My First DevOps Project</h3><p>Designed this portfolio in HTML/CSS, managed code with Git & GitHub, and deployed it live using GitHub Pages and Docker.</p><span class="tag">LINUX</span><span class="tag">GIT</span><span class="tag">DOCKER</span><br><br><a href="https://subasrimohan.github.io/my-first-devops-project/"><b>View Live Project →</b></a></div>
 
 <h2 id="figma">4. Case Study - InfoFix</h2>
-<p>InfoFix is a mobile app concept - onboarding, billing, history, settings in one consistent interface.</p>
+<p>InfoFix is a mobile application concept that brings together onboarding, account access, billing, history and settings in one consistent interface.</p>
 <h3>4.1 User Flow</h3>
-<pre>Language → Phone → OTP → Sign In / Create Account
-→ Welcome → Billing → History → Settings</pre>
-<div class="callout green">✅ <b>Outcome:</b> A consistent end-to-end mobile experience with reusable UI system.</div>
+<pre><code>Language → Phone → OTP → Sign In / Create Account
+→ Welcome → Billing → History → Settings</code></pre>
+<div class="note green">✅ <b>Outcome:</b> A consistent end-to-end mobile experience with reusable UI system.</div>
 <p><a href="https://www.figma.com/design/M9F019zNhUlT0Rbu2H5MXY/infofix?node-id=0-1&p=f&t=5T78vgzvR8XAM1YQ-0"><b>View Figma Design →</b></a></p>
 
 <h2 id="experience">5. Experience</h2>
-<table><tr><th>When</th><th>What</th></tr><tr><td><b>JAN 2026</b></td><td><b>UI/UX Intern - Crack Developers</b><br>Wireframes, prototypes, research, HTML/CSS</td></tr><tr><td><b>2026</b></td><td><b>DevOps Learning - Self Project</b><br>Linux, Git, Docker, GitHub Pages deployment</td></tr><tr><td><b>2022-2026</b></td><td><b>B.Tech IT - Jeppiaar Engineering College</b><br>Chennai • 80%</td></tr></table>
+<table><tr><th>When</th><th>What</th></tr><tr><td><b>JAN 2026</b></td><td><b>UI/UX Intern - Crack Developers</b><br>Wireframes, prototypes, research, HTML/CSS layouts</td></tr><tr><td><b>2026</b></td><td><b>DevOps Learning - Self Project</b><br>Linux, Git, Docker, GitHub Pages deployment</td></tr><tr><td><b>2022 - 2026</b></td><td><b>B.Tech IT - Jeppiaar Engineering College</b><br>Chennai • 80%</td></tr></table>
 
 <h2 id="certs">6. Certifications</h2>
-<ul class="check"><li>UI/UX Masterclass - Novitech R&D</li><li>Career Edge - TCS iON</li><li>Java Programming - NSIC</li><li>Frontend Development - TVK Technologies</li><li>UI/UX Specialization - Crack Developers</li></ul>
+<p>☐ UI/UX Masterclass - Novitech R&D<br>☐ Career Edge - TCS iON<br>☐ Java Programming - NSIC<br>☐ Frontend Development - TVK Technologies<br>☐ UI/UX Specialization - Crack Developers</p>
 
 <h2 id="contact">7. Contact</h2>
-<div class="card"><h3>Let's create something useful.</h3><p>Open to UI/UX + DevOps opportunities.</p><p style="margin-top:10px">✉️ srisubasrimohan@gmail.com<br>☎️ +91 93453 72853<br>📍 Tambaram, Chennai<br>🔗 github.com/subasrimohan</p></div>
+<div class="card"><h3>Let's create something useful.</h3><p>I'm open to opportunities where I can grow as a UI/UX designer and DevOps engineer.</p><p style="margin-top:12px">✉️ srisubasrimohan@gmail.com<br>☎️ +91 93453 72853<br>📍 Tambaram, Chennai<br>🔗 github.com/subasrimohan</p></div>
 
 <footer>© 2026 SUBASRI MOHAN • UI/UX + DEVOPS • Built with HTML/CSS, Deployed with GitHub Pages</footer>
 </main>
